@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oredr and deliver/ emmaclassic beverage</title>
+    <link rel="stylesheet" href="order.css">
+</head>
+<body>
+    
+    <!-- ========== NAVIGATION ========== -->
+
+    <header class="navbar">
+
+        <div class="logo">
+            <span>EMMA</span>
+            <small>CLASSIC BEVERAGE</small>
+        </div>
+
+        <nav>
+            <a href="index.html" class="active">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="products.html">Products</a>
+            <a href="services.html">Services</a>
+            <a href="contact.html">Contact</a>
+            <a href="Order.html" class="active">Orders</a>
+        </nav>
+
+    </header>
+
+
+    <!-- ========== HERO SECTION ========== -->
+     <section class="order-hero">
+
+        <div>
+
+            <p>EMMA CLASSIC ONLINE ORDERING</p>
+
+            <h1>
+                Order
+                <span>
+                    Pay.Receive
+                </span>
+
+                <p>
+                    Order your fovaurite Emma classic beverages and have
+                    them delivered conveniently to you.
+                </p>
+            </h1>
+        </div>
+     </section>
+
+     <!-- ========== ORDER AREA ========== -->
+
+     <main class="order-container">
+
+        <!-- ===== PRODUCTS ===== -->
+         <section class="order-products">
+
+            <div class="section-title">
+
+                <p>STEP 1</p>
+
+                <h2>
+                    Choose your
+                    <span>Products</span>
+                </h2>
+            </div>
+
+            <!-- == PRODUCT 1 == -->
+
+            <div class="order-product">
+
+                <img src="image/order1.jpg" 
+                alt="Emma classic original">
+            </div>
+
+            <div class="product-dtail">
+
+                <h3>
+                    Emma classic original
+                </h3>
+
+                <p>
+                    Refreshing classic Beverages
+                </p>
+
+                <strong>
+                    UGX 5,000
+                </strong>
+            </div>
+
+            <div class="quantity">
+
+                <label for="classicQty">
+                      Quantity
+                </label>
+
+                <input
+                 type="number"
+                id="classicQty"
+                min="0"
+                value="0"
+                data-price="5000"
+                data-name="Emma classic original">
+            </div>
+
+            <!-- ==PRODUCT 2 -->
+
+            <div class="order-product">
+
+                <img src="image/fruit 1.jpg"
+                  alt="Emma classic fruit">
+            </div>
+
+            <div class="product-details">
+
+                <h3>
+                    Emma classic fruit
+                </h3>
+
+                <p>
+                     Fruit-inspired refreshment
+                </p>
+
+                <strong>
+                    UGX 6,000
+                </strong>
+            </div>
+
+            <div class="quantity">
+
+                <label for="fruitQty">
+                    Quantity
+                </label>
+
+                <input 
+                type="number"
+                id="fruitQty"
+                min="0"
+                value="0"
+                data-price="6000"
+                data-name="Emma classic fruit">
+             </div>
+        </div>
+
+        <div class="order-product">
+
+            <img src="image/sparkling1.jpg" 
+            alt="emmaclassic Sparkling">
+
+            <div class="product-details">
+
+                <h3>
+                    Emma Classic Sparkling
+                </h3>
+
+                <p>
+                 Sparkling beverage
+                </p>
+
+                <strong>
+                    UGX 7,000
+                </strong>
+
+            </div>
+
+            <div class="quantity">
+
+                <label for="sparkling">
+                    Quantity
+                </label>
+
+                <input 
+                type="number"
+                id="sparklingQty"
+                min="0"
+                value="0"
+                data-price="7000">
+            </div>
+        </div>
+
+
+
+        <!-- == product 3 == -->
+
+
+        <!-- ========== ORDER TOTAL ==========-->
+
+        <div class="order-summary">
+
+            <h3>
+                order summary
+            </h3>
+            
+            <div id="summaryItems">
+                No products selected
+            </div>
+
+            <div class="total">
+
+                <span>
+                    Total
+                </span>
+
+                <strong id="totalprice">
+                    UGX 0
+                </strong>
+
+            </div>
+
+        </div>
+
+         </section>
+
+         <!-- ========== CUSTOMER INFORMATION ========== -->
+
+         <section class="customer-section">
+
+            <div class="section-title">
+
+                <p>STEP 2</p>
+
+                <h2>
+                    Delivery
+                    <span>Information</span>
+                </h2>
+
+            </div>
+
+            <form id="orderForm">
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+
+                        <label for="customerName">
+
+                            Full name 
+
+                        </label>
+
+                        <input
+                         type="text"
+                         id="customerName"required
+                         placeholder="Enter your full name">
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="phone">
+                            Phone Number
+                        </label>
+
+                        <input 
+                        type="tel"
+                        id="phone" required
+                        placeholder="">
+                        
+                    </div>
+                </div>   
+                
+                <div class="form-group">
+
+                    <label for="address">
+                        Delivery address
+                    </label>
+
+                    <input
+                     type="text"
+                     id="address" required
+                     placeholder="Enter your delivery Address">
+                </div>
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+
+                        <label for="location">
+                            Town/ Area
+                        </label>
+
+                        <input 
+                        type="text"
+                        id="location" required
+                        placeholder="e.g Arua">
+
+                    </div>
+
+                    <div class="form-group">
+                        
+                        <label for="deliverydDate">
+                            preferred delivered date
+                        </label> 
+                         <input 
+                         type="data"
+                         id="deliverydDate" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+
+                    <label for="mesage">
+                          Delivery Message
+                    </label>
+
+                    <textarea 
+                    id="Message"
+                    rows="5"
+                     placeholder="Any special delivery instruction"></textarea>
+                </div>
+
+                <!-- == PAYMENT == -->
+
+                <div class="section-title payment-title">
+
+                <p>STEP 3</p>
+
+                <h2>
+                    choose 
+                    <span>payment method</span>
+                </h2>
+
+              </div>
+
+              <div class="payment-options">
+
+                <input 
+                type="radio"
+                name="payment"
+                value="Moble money" required >
+
+                <div>
+                    <strong>
+                        Mobile Money
+                    </strong>
+
+                    <p>
+                        MTN / Airtel mobile money
+                    </p>
+                </div>
+
+                <label class="Payment-card">
+
+                    <input 
+                    type="radio"
+                    name="payment"
+                    value="card">
+
+                    <div>
+
+                        <strong>
+                            Debit/ credit card
+                        </strong>
+                        <p>
+                            Pay security by card
+                        </p>
+
+                    </div>
+                </label>
+
+                <label class="payment-card">
+                    
+                    <input 
+                    type="radio"
+                    name="payment"
+                    value="Cash on deliivery">
+
+                    <div>
+
+                        <strong>
+                            Cash on delivery
+                        </strong>
+
+                        <p>
+                            pay when your order arrives 
+                        </p>
+                    </div>
+
+
+                </label>
+
+              </div>
+
+              <button 
+              type="submit"
+              class="place-order">
+            place order
+        </button>
+
+          </form>
+         </section>
+
+
+     </main>
+
+
+
+     <!-- ========== TRACK ORDER ========== -->
+
+     <section class="tracking">
+
+        <div class="tracking-box">
+
+            <p class=" tracking-label">
+                ORDER TRACKING
+            </p>
+
+            <h2>
+                Track your
+                <span>Delivery</span>
+            </h2>
+
+            <p>
+                Enter your order number to check the status of
+                your Emma classic delivery
+            </p>
+
+            <div class="tracking-form">
+
+                <input 
+                type="text"
+                id="trackingNumber"
+                placeholder="Enter order number">
+
+
+                <button onclick="trackOrder()">
+                    Track Order 
+                </button>
+
+            </div>
+
+            <div 
+            id="trackingResult"
+            class="tracking-result"
+            ></div>
+        </div>
+     </section>
+
+     <!-- ========== DELIVERY STATUS ========== -->
+
+     <section class="deliivery-status">
+
+        <div class="section-title center">
+
+            <p>
+                DELIVERY PROCESSS
+            </p>
+
+            <h2>
+                From our door
+                <span>To yours</span>
+            </h2>
+        </div>
+
+        <div class="status-grid">
+
+            <div class="status-card action">
+            
+                <div class="status-number">
+                    01
+                </div>
+
+                <h3>
+                    Order Received
+                </h3>
+
+                <p>
+                    Your order has been received by Emma classic
+                </p>
+
+            </div>
+             
+            <div class="status-card">
+
+                <div class="status-number">
+                    02
+                </div>
+
+                <h3>
+                    Order confirmed
+                </h3>
+
+                <p>
+                    Your order is being prepared
+                </p>
+            </div>
+
+            
+            <div class="status-card">
+
+                <div class="status-number">
+                    03
+                </div>
+
+                <h3>
+                    Out for Delivery
+                </h3>
+
+                <p>
+                  Your beverages are on their way.
+                </p>
+            </div>
+
+
+            
+            <div class="status-card">
+
+                <div class="status-number">
+                    04
+                </div>
+
+                <h3>
+                    Deliverd
+                </h3>
+
+                <p>
+                  Your order has arrived
+                </p>
+            </div>
+        </div>
+     </section>
+
+
+     <!-- ========== FOOTER ========== -->
+      <footer>
+
+        <div class="footer-container">
+
+            <div>
+                <div class="logo">
+                    <span>
+                        EMMA 
+                    </span>
+
+                    <small>
+                        CLASSIC BEVERAGE
+                    </small>
+                </div>
+                
+                <p class="footer-text">
+                    Refreshing moments. Great taste.
+                    Quality you can trust
+                </p>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h3>
+                    Quik Links
+                </h3>
+
+                <a href="index3.html">Home</a>
+                <a href="About.html">About Us</a>
+                <a href="product.html">Products</a>
+                <a href="services.html">Services</a>
+                <a href="contact.html">Contact</a>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h3>
+                    Orders
+                </h3>
+
+                <a href="Order.html">
+                    Place an order
+                </a>
+                <a href="Order.html#tracking">
+                    Track Order
+                </a>
+
+                <a href="contact.html">
+                    Delivery Help
+                </a>
+            </div>
+
+            <div class="footer-column">
+                 <h3>
+                    Contact
+                 </h3>
+
+                 <p>uganda</p>
+                 <p>+256...</p>
+                 <p></p>
+            </div>
+        </div>
+      </footer>
+
+
+      <script src="order.js"></script>
+</body>
+</html>

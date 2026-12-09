@@ -1,0 +1,411 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #222;
+    line-height: 1.6;
+    background: #fff;
+}
+
+img {
+    width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* ================= NAVBAR ================= */
+
+.navbar {
+    min-height: 80px;
+    padding: 15px 7%;
+
+    background: #111;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    position: sticky;
+    top: 0;
+
+    z-index: 1000;
+}
+
+.logo {
+    display: flex;
+    flex-direction: column;
+    line-height: 1;
+}
+
+.logo span {
+    color: #d4af37;
+    font-size: 27px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.logo small {
+    color: #fff;
+    font-size: 9px;
+    letter-spacing: 2px;
+    margin-top: 5px;
+}
+
+.navbar nav {
+    display: flex;
+    gap: 30px;
+}
+
+.navbar nav a {
+    color: #fff;
+    font-size: 15px;
+    transition: .3s;
+}
+
+.navbar nav a:hover,
+.navbar nav a.active {
+    color: #d4af37;
+}
+
+/* ========== HERO SECTION ========== */
+.order-hero{
+    min-height: 430px;
+    background: linear-gradient(
+        rgba(0,0,0,.82),
+        rgba(0,0,0.65)
+    ),
+    url(image/order2.jpg);
+
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 70px 7%;
+    color: white;
+}
+
+.order-hero div{
+    max-width: 700px;
+
+}
+
+.order-hero p:first-child{
+    color: #d4af37;
+    letter-spacing: 3px;
+    font-size: 13px ;
+    font-weight: bold;
+}
+
+.order-hero h1{
+    font-size: 60px;
+    line-height: 1.1;
+    margin: 15px 0;
+}
+
+.order-hero h1 span{
+    color: #d4af37;
+    display: block;
+
+}
+
+.order-hero p:last-child{
+    color: #ddd;
+    font-size: 18px;
+}
+
+/* ========== MAIN ========== */
+
+.order-container{
+    max-width: 1200px;
+    margin: auto;
+    padding: 80px 7%;
+    display: grid;
+    grid-template-columns: 1.1fr.9fr;
+    gap: 40px;
+}
+
+.order-products,
+.customer-section{
+    background: white;
+    padding: 35px;
+}
+
+
+/* ========== TITLES ========== */
+
+.section-title{
+    margin-bottom: 30px;
+}
+
+.section-title >p{
+    color: #d08d1d;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.section-title h2 span{
+    color: #d4af37;
+}
+
+/* ========== PRODUCT ========= */
+
+.order-product{
+    display: grid;
+    grid-template-columns: 90px 1fr 100px;
+    gap: 20px;
+    align-items: center;
+    padding: 20px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.order-product img{
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+} 
+
+.product-details h3{
+   font-size: 17px;
+}
+
+.product-details p{
+    color: #777;
+    font-size: 13px;
+
+}
+
+.product-details strong{
+    color: #b08d1d;
+}
+
+.quality  label{
+    display: block;
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+
+.quality input{
+    width: 75px;
+    padding: 10px;
+    border: 1px solid #ccc;
+}
+
+/* ========== SUMMARY ========== */
+
+.order-summary{
+    margin-top: 30px;
+    padding: 25px;
+    background: #111;
+    color: white;
+}
+
+.order-summary h3{
+    color: #d4af37;
+    margin-bottom: 15px;
+}
+
+#summaryItems{
+    color: #bbb;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.total{
+    border-top: 1px solid #444;
+    padding-top: 15px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.total strong{
+    color: #d4af37;
+}
+
+/* ========== FORM ========== */
+.form-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.form-group{
+    margin-bottom: 20px;
+
+}
+
+.form-group label{
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 7px;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select{
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ddd;
+    background: #fafafa;
+    outline: none;
+}
+
+.form-group input:focus,
+.form-group textarea:focus{
+    border-color: #d4af37;
+}
+
+.payment-title{
+    margin-top: 35px;
+}
+
+.payment-options{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.payment-card{
+    display: flex;
+    gap: 12px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    cursor: pointer;
+}
+
+.payment-card p{
+    color: #777;
+    font-size: 12px;
+}
+
+.place-order{
+    width: 100%;
+    margin-top: 25px;
+    padding: 16px;
+    border: none;
+    background: #d4af37;
+    color: #111;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.place-order:hover{
+    background: #111;
+    color: #d4af37;
+}
+
+/* ========== TRACKING ========== */
+.tracking{
+    background: #111;
+    color: white;
+    padding: 90px 7%;
+}
+
+.tracking-box{
+    max-width: 750px;
+    margin: auto;
+    text-align: center;
+}
+
+.tracking-label{
+    color: #d4af37;
+    font-weight: bold;
+    letter-spacing: 3px;
+    font-size: 12px;
+}
+
+.tracking-box h2{
+    font-size: 42px;
+    margin: 10px 0;
+}
+
+.tracking-box h2 span{
+    color: #d4af37;
+}
+
+.tracking-box >p{
+    color: #aaa;
+    margin-bottom: 30px;
+}
+
+.tracking-form{
+    display: flex;
+}
+
+.tracking-form input{
+    flex: 1;
+    padding: 15px;
+    border: none;
+    outline: none;
+}
+
+.tracking-form button{
+    padding: 15px 25px;
+    background: #d4af37;
+    color: #111;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.tracking-result{
+    margin-top: 25px;
+    padding: 20px;
+    color: #d4af37;
+}
+
+/* ========== DELIVERY STATUS ========== */
+.deliivery-status{
+    padding: 90px 7%;
+    background: white
+
+}
+
+.center{
+    text-align: center;
+}
+
+.status-grid{
+    max-width: 1100px ;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.status-card{
+    padding: 30px;
+    background: #f5f5f5;
+    border-top: 3px solid #ccc;
+}
+
+.status-card.active{
+    border-top-color: #d4af37;
+}
+
+.status-number{
+    color: #d4af37;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.status-card p{
+    color: #777;
+    font-size: 14px;
+}
+

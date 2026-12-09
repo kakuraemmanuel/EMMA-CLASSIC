@@ -1,0 +1,15 @@
+body{
+    background-color: #111;
+}
+
+div {
+    padding: 20px;
+}
+
+.grid-parent{
+    background-color: lightgray;
+}
+
+.grid-child{
+    background-color: turquoise;
+}
